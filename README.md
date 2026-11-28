@@ -13,9 +13,9 @@ This repository documents an early TEN.IO experiment in Ethereum NFTs with nativ
 
 ## Historical correction — 2026-11-28
 
-The previous README attributed this address to June 9, 2024 and block 19884434. Four RPC providers confirmed that [block 19884434](https://etherscan.io/block/19884434) actually dates to May 16, 2024, 18:50:23 UTC. Two independent RPC providers (dRPC and BlockPI) agreed on the successful creation receipt, contract address, deployer, block and timestamp listed above. The 2024 block is not the creation block of this address. Earlier work is not excluded, but would require its own evidence. The [original README](https://github.com/ten-io-meta/TENIO-Origin/blob/aa2c7076fbff3d9c8b2e7069b9d89b7129dec343/README.md) remains in Git history.
+The previous README attributed this address to June 9, 2024 and block 19884434. Four RPC providers confirmed that [block 19884434](https://etherscan.io/block/19884434) actually dates to May 16, 2024, 18:50:23 UTC. Two independent RPC providers (dRPC and BlockPI) agreed on the successful creation receipt, contract address, deployer, block and timestamp listed above. The 2024 block is not the creation block of this address. The author confirms that TEN.IO began in June 2025; the 2024 date was a documentation error. The [original README](https://github.com/ten-io-meta/TENIO-Origin/blob/aa2c7076fbff3d9c8b2e7069b9d89b7129dec343/README.md) remains in Git history.
 
-Corrección en español: el despliegue de esta dirección está documentado el 12 de junio de 2025, no en 2024. Esta corrección no descarta antecedentes anteriores aún no verificados.
+Corrección en español: el despliegue de esta dirección está documentado el 12 de junio de 2025, no en 2024. El autor confirma que TEN.IO comenzó en junio de 2025; la fecha de 2024 fue un error documental.
 
 ## Public evidence and related work
 
